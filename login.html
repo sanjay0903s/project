@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login page</title>
+
+        <style>
+         *{
+          padding: 0;
+          margin: 0;
+          box-sizing: border-box;
+         }
+
+         .outer{
+          height: 100vh;
+          display: flex;
+         }
+
+         .right{
+          flex-basis: 45%;
+           display: flex;
+           justify-content: center;
+           align-items: center;
+         }
+
+         .right > img{
+          height: 60%;
+         }
+
+         .left{
+          flex-basis: 55%;
+          display: flex;
+          flex-direction: column;
+          background-color: #212121;
+          color:white;
+          justify-content: center;
+          align-items: center;
+          border-top-right-radius: 50px;
+          border-bottom-right-radius: 50px;
+          gap:20px;
+         }
+
+         .left > h1{
+          text-transform: capitalize ;
+          letter-spacing: 1.4px;
+         }
+
+         form{
+          width: 450px;
+          background-color: white;
+          padding: 20px 40px;
+          border-radius: 20px;
+         }
+
+         form > input{
+          display: block;
+          width: 100%;
+          padding: 10px;
+          margin-bottom: 10px;
+          border-radius: 10px;
+          outline: none;
+          border: 2px solid #666;
+         }
+
+         form > label{
+          display: block;
+          font-size: 19px;
+          font-weight: bold;
+          letter-spacing: 1.3px;
+          text-transform: uppercase;
+          margin-bottom: 10px;
+          color:black;
+         }
+
+         form > button{
+          width: 100%;
+          padding: 10px;
+          border-radius: 10px;
+          border: none;
+          background-color: rgb(13, 204, 13);
+          font-size: 18px;
+          font-weight: bold;
+          cursor: pointer;
+          color:white;
+          text-transform: uppercase;
+          letter-spacing: 1.3px;
+         }
+
+         form > button:hover{
+          background-color:  rgb(10, 164, 10);;
+         }
+
+         footer{
+          width: 450px;
+          display: flex;
+          justify-content: space-between;
+         }
+
+         footer > p{
+          font-size: 19px;
+          font-weight: bold;
+          text-transform: capitalize;
+         }
+
+         footer > a{
+          font-size: 19px;
+          text-decoration: none;
+          font-weight: bold;
+          color:white;
+         }
+    </style>
+</head>
+<body>
+    
+    <div class="outer">
+         <div class="left">
+
+             <h1> login page</h1>
+
+             <form action="" id="f2">
+                 <label for="">enter email</label>
+                 <input type="text" id="un" placeholder="enter your email">
+                 <label for="">enter password</label>
+                 <input type="text" id="up" placeholder="enter your password">
+
+                 <button>login</button>
+             </form>
+
+             <footer>
+                 <p>don't have an accout ?</p>
+                 <a href="./signup.html" >signup</a>
+             </footer>
+         </div>
+
+         <div class="right">
+             <img src="https://static.vecteezy.com/system/resources/previews/005/879/539/non_2x/cloud-computing-modern-flat-concept-for-web-banner-design-man-enters-password-and-login-to-access-cloud-storage-for-uploading-and-processing-files-illustration-with-isolated-people-scene-free-vector.jpg" alt="">
+         </div>
+    </div>
+
+    <script src="./login.js"></script>
+</body>
+</html>

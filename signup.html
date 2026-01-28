@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>singup page</title>
+
+    <style>
+         *{
+          padding: 0;
+          margin: 0;
+          box-sizing: border-box;
+         }
+
+         .outer{
+          height: 100vh;
+          display: flex;
+         }
+
+         .left{
+          flex-basis: 45%;
+           display: flex;
+           justify-content: center;
+           align-items: center;
+         }
+
+         .left > img{
+          height: 60%;
+         }
+
+         .right{
+          flex-basis: 55%;
+          display: flex;
+          flex-direction: column;
+          background-color: #212121;
+          color:white;
+          justify-content: center;
+          align-items: center;
+          border-top-left-radius: 50px;
+          border-bottom-left-radius: 50px;
+          gap:20px;
+         }
+
+         .right > h1{
+          text-transform: capitalize ;
+          letter-spacing: 1.4px;
+         }
+
+         form{
+          width: 450px;
+          background-color: white;
+          padding: 20px 40px;
+          border-radius: 20px;
+         }
+
+         form > input{
+          display: block;
+          width: 100%;
+          padding: 10px;
+          margin-bottom: 10px;
+          border-radius: 10px;
+          outline: none;
+          border: 2px solid #666;
+         }
+
+         form > label{
+          display: block;
+          font-size: 19px;
+          font-weight: bold;
+          letter-spacing: 1.3px;
+          text-transform: uppercase;
+          margin-bottom: 10px;
+          color:black;
+         }
+
+         form > button{
+          width: 100%;
+          padding: 10px;
+          border-radius: 10px;
+          border: none;
+          background-color: rgb(13, 204, 13);
+          font-size: 18px;
+          font-weight: bold;
+          cursor: pointer;
+          color:white;
+          text-transform: uppercase;
+          letter-spacing: 1.3px;
+         }
+
+         form > button:hover{
+          background-color:  rgb(10, 164, 10);;
+         }
+
+         footer{
+          width: 450px;
+          display: flex;
+          justify-content: space-between;
+         }
+
+         footer > p{
+          font-size: 19px;
+          font-weight: bold;
+          text-transform: capitalize;
+         }
+
+         footer > a{
+          font-size: 19px;
+          text-decoration: none;
+          font-weight: bold;
+          color:white;
+         }
+    </style>
+</head>
+<body>
+    
+    <div class="outer">
+         <div class="left">
+
+            <img src="https://static.vecteezy.com/system/resources/previews/003/689/228/non_2x/online-registration-or-sign-up-login-for-account-on-smartphone-app-user-interface-with-secure-password-mobile-application-for-ui-web-banner-access-cartoon-people-illustration-vector.jpg" alt="">
+
+         </div>
+
+         <div class="right">
+
+               <h1> signup page</h1>
+
+               <form action="" id="f1">
+                  <label for="">enter name</label>
+                  <input type="text" placeholder="enter your name" id="username" required>
+                  <label for="">enter password</label>
+                  <input type="text" placeholder="enter your password" id="userpass" required>
+                  <label for="">enter email</label>
+                  <input type="text" placeholder="enter your email" id="useremail" required>
+
+                  <button>signup</button>
+               </form>
+
+               <footer>
+                 <p>already have an accout ?</p>
+                 <a href="./login.html" >Login</a>
+               </footer>
+         </div>
+    </div>
+
+
+    <script src="./signup.js"></script>
+</body>
+</html>
